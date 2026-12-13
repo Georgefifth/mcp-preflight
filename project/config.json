@@ -28,5 +28,5 @@
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
   "live_url": "https://mcp-preflight.vercel.app",
-  "repo_url": ""
+  "repo_url": "https://github.com/Georgefifth/mcp-preflight"
 }

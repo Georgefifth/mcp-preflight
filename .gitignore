@@ -14,6 +14,10 @@ __pycache__/
 scripts/browser/node_modules
 evidence/probe*/
 demo/raw/
+demo/capture/
+demo/remotion/public/
+demo/remotion/node_modules
+.vercel/
 # Third-party reference images in taste/ are for private calibration only
 taste/**/*.png
 taste/**/*.jpg

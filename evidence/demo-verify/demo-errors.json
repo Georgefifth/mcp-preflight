@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp": "2026-12-13T14:27:42.884Z",
+    "attempt": 1,
+    "maxAttempts": 2,
+    "ok": true,
+    "exhaustedRetries": false,
+    "video": "/home/yap/Hack/agent-stack-48/submission/assets/demo.mp4",
+    "failedChecks": [],
+    "warnChecks": [
+      {
+        "name": "narration_wpm",
+        "status": "WARN",
+        "observed": "117.6 WPM",
+        "threshold": "target 135-175 WPM (FAIL <115 or >195)"
+      }
+    ]
+  }
+]

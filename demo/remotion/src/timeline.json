@@ -1,0 +1,321 @@
+{
+  "fps": 30,
+  "frames": 2061,
+  "durationSec": 68.7,
+  "overlapFrames": 8,
+  "preset": "product-first",
+  "bgm": "editorial",
+  "mixAudioFile": "audio/mix.m4a",
+  "bgmDuckedFile": "audio/bgm-ducked-only.m4a",
+  "firstLiveSec": 8.57,
+  "liveRatio": 0.569,
+  "totalWords": 124,
+  "estimatedWpm": 117.6,
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "vo": "Copying an MCP config looks clean on paper, until a remote server dies or silently changes its tools after approval.",
+      "minDuration": 8,
+      "audioDuration": 7.68,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 0,
+      "frames": 265,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.707,
+      "audioStepSec": 8.5667,
+      "durationSec": 8.833,
+      "audioDur": 7.68
+    },
+    {
+      "id": "live-audit",
+      "kind": "live",
+      "segment": "live-audit",
+      "vo": "Open MCP Preflight and click Run preflight check. Within two seconds, Wellknown probes score all 6 servers.",
+      "audioDuration": 8.064,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 257,
+      "frames": 272,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.556,
+      "audioStepSec": 8.8,
+      "durationSec": 9.067,
+      "audioDur": 8.064,
+      "focusFrames": [
+        {
+          "frame": 61,
+          "x": 1356,
+          "y": 459,
+          "rect": {
+            "xPct": 64.74,
+            "yPct": 39.7,
+            "wPct": 11.77,
+            "hPct": 5.56
+          }
+        }
+      ]
+    },
+    {
+      "id": "live-evidence",
+      "kind": "live",
+      "segment": "live-evidence",
+      "vo": "Firecrawl shows 36 tool-surface changes, including updates without a version bump, while GitHub is honestly marked reachable needs sign-in.",
+      "audioDuration": 11.544,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 521,
+      "frames": 377,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.576,
+      "audioStepSec": 12.3,
+      "durationSec": 12.567,
+      "audioDur": 11.544,
+      "focusFrames": [
+        {
+          "frame": 18,
+          "x": 1385,
+          "y": 723,
+          "rect": {
+            "xPct": 67.66,
+            "yPct": 64.33,
+            "wPct": 8.96,
+            "hPct": 5.19
+          }
+        },
+        {
+          "frame": 36,
+          "x": 960,
+          "y": 1107,
+          "rect": {
+            "xPct": 23.59,
+            "yPct": 83.59,
+            "wPct": 52.81,
+            "hPct": 16.41
+          }
+        }
+      ]
+    },
+    {
+      "id": "live-replace",
+      "kind": "live",
+      "segment": "live-replace",
+      "vo": "For the unreachable weather server, one click resolves live verified alternatives from Wellknown and swaps a working endpoint into your config.",
+      "audioDuration": 8.4,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 890,
+      "frames": 282,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.553,
+      "audioStepSec": 9.1333,
+      "durationSec": 9.4,
+      "audioDur": 8.4,
+      "focusFrames": [
+        {
+          "frame": 17,
+          "x": 960,
+          "y": 1585
+        },
+        {
+          "frame": 52,
+          "x": 1372,
+          "y": 711,
+          "rect": {
+            "xPct": 66.25,
+            "yPct": 63.24,
+            "wPct": 10.36,
+            "hPct": 5.19
+          }
+        },
+        {
+          "frame": 103,
+          "x": 1367,
+          "y": 907,
+          "rect": {
+            "xPct": 66.77,
+            "yPct": 81.4,
+            "wPct": 8.85,
+            "hPct": 5.19
+          }
+        },
+        {
+          "frame": 151,
+          "x": 1367,
+          "y": 907,
+          "rect": {
+            "xPct": 66.77,
+            "yPct": 81.4,
+            "wPct": 8.85,
+            "hPct": 5.19
+          }
+        },
+        {
+          "frame": 169,
+          "x": 960,
+          "y": -641
+        }
+      ]
+    },
+    {
+      "id": "live-agent-mcp",
+      "kind": "live",
+      "segment": "live-agent-mcp",
+      "vo": "AI agents can run the exact same audit programmatically over our Streamable HTTP MCP endpoint before connecting.",
+      "audioDuration": 7.944,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 1164,
+      "frames": 273,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.709,
+      "audioStepSec": 8.8333,
+      "durationSec": 9.1,
+      "audioDur": 7.944,
+      "focusFrames": [
+        {
+          "frame": 17,
+          "x": 960,
+          "y": 82,
+          "rect": {
+            "xPct": 22.5,
+            "yPct": 1.48,
+            "wPct": 55,
+            "hPct": 12.2
+          }
+        },
+        {
+          "frame": 52,
+          "x": 1371,
+          "y": 98,
+          "rect": {
+            "xPct": 65.26,
+            "yPct": 6.28,
+            "wPct": 12.24,
+            "hPct": 5.56
+          }
+        }
+      ]
+    },
+    {
+      "id": "proof-flow",
+      "kind": "proof",
+      "vo": "Under the hood, our serverless engine queries Wellknown's 122,664 records for live uptime, immutable tool-surface events, and verified replacements.",
+      "minDuration": 11,
+      "audioDuration": 11.496,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 1429,
+      "frames": 380,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.724,
+      "audioStepSec": 12.4,
+      "durationSec": 12.667,
+      "audioDur": 11.496
+    },
+    {
+      "id": "closing",
+      "kind": "closing",
+      "vo": "Audit any MCP config in seconds with zero setup at mcp-preflight.vercel.app.",
+      "minDuration": 7,
+      "audioDuration": 8.112,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 1801,
+      "frames": 260,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.375,
+      "audioStepSec": 8.6667,
+      "durationSec": 8.667,
+      "audioDur": 8.112
+    }
+  ],
+  "captions": [
+    {
+      "startMs": 180,
+      "endMs": 4521,
+      "text": "Copying an MCP config looks clean on paper, until a remote server"
+    },
+    {
+      "startMs": 4521,
+      "endMs": 7860,
+      "text": "dies or silently changes its tools after approval."
+    },
+    {
+      "startMs": 8747,
+      "endMs": 12475,
+      "text": "Open MCP Preflight and click Run preflight check."
+    },
+    {
+      "startMs": 12475,
+      "endMs": 16811,
+      "text": "Within two seconds, Wellknown probes score all 6 servers."
+    },
+    {
+      "startMs": 17547,
+      "endMs": 23277,
+      "text": "Firecrawl shows 36 tool-surface changes, including updates without a"
+    },
+    {
+      "startMs": 23277,
+      "endMs": 28417,
+      "text": "version bump, while GitHub is honestly marked reachable needs"
+    },
+    {
+      "startMs": 28417,
+      "endMs": 29091,
+      "text": "sign-in."
+    },
+    {
+      "startMs": 29847,
+      "endMs": 33898,
+      "text": "For the unreachable weather server, one click resolves live verified"
+    },
+    {
+      "startMs": 33898,
+      "endMs": 37830,
+      "text": "alternatives from Wellknown and swaps a working endpoint into your"
+    },
+    {
+      "startMs": 37830,
+      "endMs": 38247,
+      "text": "config."
+    },
+    {
+      "startMs": 38980,
+      "endMs": 43560,
+      "text": "AI agents can run the exact same audit programmatically over our"
+    },
+    {
+      "startMs": 43560,
+      "endMs": 46924,
+      "text": "Streamable HTTP MCP endpoint before connecting."
+    },
+    {
+      "startMs": 47813,
+      "endMs": 52931,
+      "text": "Under the hood, our serverless engine queries Wellknown's 122,664"
+    },
+    {
+      "startMs": 52931,
+      "endMs": 58285,
+      "text": "records for live uptime, immutable tool-surface events, and verified"
+    },
+    {
+      "startMs": 58285,
+      "endMs": 59309,
+      "text": "replacements."
+    },
+    {
+      "startMs": 60213,
+      "endMs": 65621,
+      "text": "Audit any MCP config in seconds with zero setup at"
+    },
+    {
+      "startMs": 65621,
+      "endMs": 68325,
+      "text": "mcp-preflight.vercel.app."
+    }
+  ]
+}

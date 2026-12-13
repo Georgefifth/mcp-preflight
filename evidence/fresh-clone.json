@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "commit": "85ffc8c752b79700ee0a7df4e7507dc705305db6",
+  "source": "/home/yap/Hack/agent-stack-48",
+  "steps": [
+    "install: ok",
+    "build: ok",
+    "start: ok (http://localhost:5173 answers 200)",
+    "probe: ok"
+  ],
+  "at": "2026-12-13T14:21:24+00:00"
+}

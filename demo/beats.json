@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hook",
+    "kind": "hook",
+    "vo": "Copying an MCP config looks clean on paper, until a remote server dies or silently changes its tools after approval.",
+    "minDuration": 8.0
+  },
+  {
+    "id": "live-audit",
+    "kind": "live",
+    "segment": "live-audit",
+    "vo": "Open MCP Preflight and click Run preflight check. Within two seconds, Wellknown probes score all 6 servers."
+  },
+  {
+    "id": "live-evidence",
+    "kind": "live",
+    "segment": "live-evidence",
+    "vo": "Firecrawl shows 36 tool-surface changes, including updates without a version bump, while GitHub is honestly marked reachable needs sign-in."
+  },
+  {
+    "id": "live-replace",
+    "kind": "live",
+    "segment": "live-replace",
+    "vo": "For the unreachable weather server, one click resolves live verified alternatives from Wellknown and swaps a working endpoint into your config."
+  },
+  {
+    "id": "live-agent-mcp",
+    "kind": "live",
+    "segment": "live-agent-mcp",
+    "vo": "AI agents can run the exact same audit programmatically over our Streamable HTTP MCP endpoint before connecting."
+  },
+  {
+    "id": "proof-flow",
+    "kind": "proof",
+    "vo": "Under the hood, our serverless engine queries Wellknown's 122,664 records for live uptime, immutable tool-surface events, and verified replacements.",
+    "minDuration": 11.0
+  },
+  {
+    "id": "closing",
+    "kind": "closing",
+    "vo": "Audit any MCP config in seconds with zero setup at mcp-preflight.vercel.app.",
+    "minDuration": 7.0
+  }
+]

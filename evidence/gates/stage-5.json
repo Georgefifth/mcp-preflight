@@ -1,17 +1,8 @@
 {
   "stage": 5,
   "title": "Independent review",
-  "exit": 1,
-  "at": "2026-12-13T14:20:50+00:00",
-  "failed": [
-    {
-      "check": "fresh-clone test passed",
-      "detail": "run scripts/fresh_clone_test.sh"
-    },
-    {
-      "check": "fresh-clone test ran on the current commit",
-      "detail": "tested none, HEAD is 8c32b522"
-    }
-  ],
+  "exit": 0,
+  "at": "2026-12-13T14:21:47+00:00",
+  "failed": [],
   "human": []
 }

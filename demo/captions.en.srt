@@ -1,0 +1,67 @@
+1
+00:00:00,180 --> 00:00:04,521
+Copying an MCP config looks clean on paper, until a remote server
+
+2
+00:00:04,521 --> 00:00:07,860
+dies or silently changes its tools after approval.
+
+3
+00:00:08,747 --> 00:00:12,475
+Open MCP Preflight and click Run preflight check.
+
+4
+00:00:12,475 --> 00:00:16,811
+Within two seconds, Wellknown probes score all 6 servers.
+
+5
+00:00:17,547 --> 00:00:23,277
+Firecrawl shows 36 tool-surface changes, including updates without a
+
+6
+00:00:23,277 --> 00:00:28,417
+version bump, while GitHub is honestly marked reachable needs
+
+7
+00:00:28,417 --> 00:00:29,091
+sign-in.
+
+8
+00:00:29,847 --> 00:00:33,898
+For the unreachable weather server, one click resolves live verified
+
+9
+00:00:33,898 --> 00:00:37,830
+alternatives from Wellknown and swaps a working endpoint into your
+
+10
+00:00:37,830 --> 00:00:38,247
+config.
+
+11
+00:00:38,980 --> 00:00:43,560
+AI agents can run the exact same audit programmatically over our
+
+12
+00:00:43,560 --> 00:00:46,924
+Streamable HTTP MCP endpoint before connecting.
+
+13
+00:00:47,813 --> 00:00:52,931
+Under the hood, our serverless engine queries Wellknown's 122,664
+
+14
+00:00:52,931 --> 00:00:58,285
+records for live uptime, immutable tool-surface events, and verified
+
+15
+00:00:58,285 --> 00:00:59,309
+replacements.
+
+16
+00:01:00,213 --> 00:01:05,621
+Audit any MCP config in seconds with zero setup at
+
+17
+00:01:05,621 --> 00:01:08,325
+mcp-preflight.vercel.app.

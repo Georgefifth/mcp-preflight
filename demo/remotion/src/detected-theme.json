@@ -1,0 +1,21 @@
+{
+  "mode": "light",
+  "sourceUrl": "https://mcp-preflight.vercel.app",
+  "detectedAt": "2026-12-13T14:25:22.404Z",
+  "theme": {
+    "bg": "#faf8f3",
+    "surface": "#ffffff",
+    "ink": "#111111",
+    "muted": "#57534e",
+    "accent": "#1f6f50",
+    "accentSoft": "#dbe5dc",
+    "warn": "#b45309",
+    "warnSoft": "#fef3c7",
+    "danger": "#b91c1c",
+    "rule": "#d5d3cf",
+    "stageBg": "#111820",
+    "stageInk": "#f6f3ee",
+    "fontDisplay": "Newsreader, Georgia, serif",
+    "fontSans": "\"Libre Franklin\", sans-serif"
+  }
+}

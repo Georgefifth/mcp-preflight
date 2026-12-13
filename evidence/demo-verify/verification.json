@@ -1,0 +1,161 @@
+{
+  "ok": true,
+  "attempt": 1,
+  "maxAttempts": 2,
+  "exhaustedRetries": false,
+  "video": "/home/yap/Hack/agent-stack-48/submission/assets/demo.mp4",
+  "durationSec": 68.715,
+  "sizeBytes": 11249116,
+  "bitRate": 1309654,
+  "videoStream": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1"
+  },
+  "audioStream": {
+    "codec": "aac"
+  },
+  "decodeClean": true,
+  "decodeErrors": null,
+  "loudness": {
+    "integratedLufs": -16.5,
+    "truePeakDbTp": -1.36,
+    "lra": 4.9
+  },
+  "silenceFinal": {
+    "count": 0,
+    "maxSec": 0,
+    "gaps": []
+  },
+  "silenceVoiceOnly": {
+    "count": 6,
+    "maxSec": 1.055,
+    "gaps": [
+      {
+        "startSec": 7.804,
+        "endSec": 8.836,
+        "durationSec": 1.032
+      },
+      {
+        "startSec": 16.769,
+        "endSec": 17.639,
+        "durationSec": 0.87
+      },
+      {
+        "startSec": 29.025,
+        "endSec": 29.941,
+        "durationSec": 0.916
+      },
+      {
+        "startSec": 38.214,
+        "endSec": 39.071,
+        "durationSec": 0.857
+      },
+      {
+        "startSec": 46.853,
+        "endSec": 47.908,
+        "durationSec": 1.055
+      },
+      {
+        "startSec": 59.271,
+        "endSec": 60.309,
+        "durationSec": 1.038
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "streams_and_resolution",
+      "status": "PASS",
+      "observed": "1920x1080, dur=68.7s",
+      "threshold": "video+audio, width>=1280, dur>1s"
+    },
+    {
+      "name": "decode_clean",
+      "status": "PASS",
+      "observed": "clean",
+      "threshold": "0 decode errors"
+    },
+    {
+      "name": "voice_silence_gap",
+      "status": "PASS",
+      "observed": "1.055s (6 gaps)",
+      "threshold": "PASS<=1.5s, hard FAIL>3.0s"
+    },
+    {
+      "name": "loudness_lufs",
+      "status": "PASS",
+      "observed": "-16.5 LUFS, peak -1.36 dBTP",
+      "threshold": "target -16 +-2.5 LUFS, peak <=0 dBTP"
+    },
+    {
+      "name": "product_first_entry",
+      "status": "PASS",
+      "observed": "8.57s",
+      "threshold": "<= 45.0s before live UI"
+    },
+    {
+      "name": "live_product_ratio",
+      "status": "PASS",
+      "observed": "58.4%",
+      "threshold": ">= 50% target (FAIL < 42%)"
+    },
+    {
+      "name": "narration_wpm",
+      "status": "WARN",
+      "observed": "117.6 WPM",
+      "threshold": "target 135-175 WPM (FAIL <115 or >195)"
+    },
+    {
+      "name": "spotlight_bounds",
+      "status": "PASS",
+      "observed": "all in bounds",
+      "threshold": "all rects within [0..100]%"
+    },
+    {
+      "name": "srt_sidecar",
+      "status": "PASS",
+      "observed": "17 cues",
+      "threshold": ">= 1 subtitle cue"
+    }
+  ],
+  "failedCount": 0,
+  "warnCount": 1,
+  "contactSheet24": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/contact-24.jpg",
+  "contactSheet": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/contact.jpg",
+  "frames": [
+    {
+      "timeSec": 1.43,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f01-1.4s.png"
+    },
+    {
+      "timeSec": 7.16,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f02-7.2s.png"
+    },
+    {
+      "timeSec": 18.61,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f03-18.6s.png"
+    },
+    {
+      "timeSec": 27.2,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f04-27.2s.png"
+    },
+    {
+      "timeSec": 38.65,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f05-38.6s.png"
+    },
+    {
+      "timeSec": 52.97,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f06-53.0s.png"
+    },
+    {
+      "timeSec": 58.69,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f07-58.7s.png"
+    },
+    {
+      "timeSec": 67.28,
+      "file": "/home/yap/Hack/agent-stack-48/evidence/demo-verify/frames/f08-67.3s.png"
+    }
+  ]
+}

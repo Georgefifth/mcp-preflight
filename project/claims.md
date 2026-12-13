@@ -24,3 +24,4 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | Wellknown HTTP API documentation | https://wellknown.network/docs/api | url |
 | 6 real-input fixtures pass | evaluation/fixture-results.md | file |
 | 16 live browser assertions pass | evaluation/final-round-1.md | file |
+| 57% live product footage in 68.7s demo video | evidence/demo-verify/verification.json | file |

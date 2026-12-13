@@ -67,7 +67,7 @@ export default function App() {
     setSwapBanner(null);
   }
 
-  async function runAudit(overrideText?: string) {
+  async function runAudit(overrideText?: string, keepSwapBanner = false) {
     const raw = (overrideText ?? configText).trim();
     if (!raw) {
       setError('Paste an mcp.json object with "mcpServers", or load a sample preset above.');
@@ -90,7 +90,7 @@ export default function App() {
 
     setLoading(true);
     setError(null);
-    setSwapBanner(null);
+    if (!keepSwapBanner) setSwapBanner(null);
     try {
       const resp = await fetch('/api/preflight', {
         method: 'POST',
@@ -129,7 +129,7 @@ export default function App() {
       setConfigText(nextJson);
       setSelectedPreset('custom');
       setSwapBanner(`Replaced "${serverKey}" with live Wellknown server "${candidate.name}" (${newKey}).`);
-      void runAudit(nextJson);
+      void runAudit(nextJson, true);
     } catch {
       setError('Could not update config JSON during swap.');
     }
