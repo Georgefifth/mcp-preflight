@@ -1,0 +1,58 @@
+{
+  "steps": [
+    {
+      "name": "default preloaded config has 6 servers",
+      "ok": true
+    },
+    {
+      "name": "default sample 6 rows within 8s",
+      "ok": true,
+      "detail": "812ms"
+    },
+    {
+      "name": "summary tabs All/Block/Review/Pass/Not indexed",
+      "ok": true
+    },
+    {
+      "name": "filesystem Not indexed",
+      "ok": true
+    },
+    {
+      "name": "firecrawl + weather-history + github + notion labels",
+      "ok": true
+    },
+    {
+      "name": "1366x768 no horizontal overflow",
+      "ok": true,
+      "detail": "{\"sw\":1366,\"cw\":1366}"
+    },
+    {
+      "name": "replacement drawer opens with capability query + load CTA",
+      "ok": true
+    },
+    {
+      "name": "live candidates with uptime appear",
+      "ok": true,
+      "detail": "candidates=5"
+    },
+    {
+      "name": "swap updates editor with valid JSON; weather-history replaced",
+      "ok": true,
+      "detail": "keys=[\"context7\",\"github\",\"weather-forecast-for-ai-agents\",\"memory\",\"firecrawl\"]"
+    },
+    {
+      "name": "swapped entry is a live replacement (url/http)",
+      "ok": true,
+      "detail": "{\"url\":\"https://emttn--weather-forecast.apify.actor/mcp\"}"
+    },
+    {
+      "name": "Export cleaned mcp.json available",
+      "ok": true
+    },
+    {
+      "name": "no console errors in flow",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

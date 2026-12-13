@@ -1,0 +1,68 @@
+{
+  "steps": [
+    {
+      "name": "empty editor prompt + focus",
+      "ok": true,
+      "detail": "msgPresent=true focused=true"
+    },
+    {
+      "name": "malformed JSON inline error + text kept",
+      "ok": true,
+      "detail": "invalidMsg=true kept=true"
+    },
+    {
+      "name": "missing mcpServers error",
+      "ok": true,
+      "detail": "msg=true"
+    },
+    {
+      "name": "custom 5-server audit renders 5 rows",
+      "ok": true,
+      "detail": "1352ms"
+    },
+    {
+      "name": "summary counts present",
+      "ok": true
+    },
+    {
+      "name": "memory labeled Not indexed (local package)",
+      "ok": true
+    },
+    {
+      "name": "weather-history blocked unreachable",
+      "ok": true
+    },
+    {
+      "name": "github needs sign-in",
+      "ok": true
+    },
+    {
+      "name": "firecrawl tool-surface drift reason",
+      "ok": true
+    },
+    {
+      "name": "context7 evidence drawer: tool names",
+      "ok": true,
+      "detail": "context7 https://mcp.context7.com/mcp REVIEW Live · surface drifted 100% (60/60) · 88 ms Wellknown recorded 6 tool-surface changes. The latest was 2026-12-07 an"
+    },
+    {
+      "name": "context7 evidence drawer: probe stats",
+      "ok": true
+    },
+    {
+      "name": "context7 evidence drawer: Observed by Wellknown link -> wellknown.network",
+      "ok": false
+    },
+    {
+      "name": "firecrawl evidence shows firecrawl_search + dates + probe stats",
+      "ok": true,
+      "detail": "firecrawl https://mcp.firecrawl.dev/v2/mcp REVIEW Live · surface drifted 100% (61/61) · 89 ms Wellknown recorded 36 tool-surface changes. The latest was 2026-12"
+    },
+    {
+      "name": "driver exception",
+      "ok": false,
+      "detail": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /Swap into config/i }).first() to be visible\u001b[22m\n\n    at /home/yap/Hack/agent-stack-48/evaluation/slice-driver.mjs:120:17"
+    }
+  ],
+  "errors": []
+}

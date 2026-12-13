@@ -1,0 +1,143 @@
+{
+  "url": "https://mcp-preflight.vercel.app",
+  "at": "2026-12-13T14:10:28.301Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 2436,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "MCP Preflight — Audit MCP Server Uptime & Tool Drift",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 758,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.5738786279683378,
+      "lowContrastShare": 0,
+      "upperShare": 0.036053130929791274,
+      "families": [
+        [
+          "JetBrains Mono",
+          435
+        ],
+        [
+          "Libre Franklin",
+          310
+        ],
+        [
+          "Newsreader",
+          13
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 6,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 94,
+      "controlsTotal": 6,
+      "controlsInFold": 6
+    },
+    "laptop": {
+      "loadMs": 2505,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "MCP Preflight — Audit MCP Server Uptime & Tool Drift",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "totalChars": 758,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.5738786279683378,
+      "lowContrastShare": 0,
+      "upperShare": 0.036053130929791274,
+      "families": [
+        [
+          "JetBrains Mono",
+          435
+        ],
+        [
+          "Libre Franklin",
+          310
+        ],
+        [
+          "Newsreader",
+          13
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 6,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 94,
+      "controlsTotal": 6,
+      "controlsInFold": 6
+    },
+    "mobile": {
+      "loadMs": 2286,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "MCP Preflight — Audit MCP Server Uptime & Tool Drift",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 758,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0.5738786279683378,
+      "lowContrastShare": 0,
+      "upperShare": 0.036053130929791274,
+      "families": [
+        [
+          "JetBrains Mono",
+          435
+        ],
+        [
+          "Libre Franklin",
+          310
+        ],
+        [
+          "Newsreader",
+          13
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 6,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 94,
+      "controlsTotal": 6,
+      "controlsInFold": 6
+    }
+  },
+  "findings": [
+    {
+      "sev": "WARN",
+      "code": "mono-heavy",
+      "msg": "desktop: 57% of text is monospace"
+    },
+    {
+      "sev": "WARN",
+      "code": "mono-heavy",
+      "msg": "laptop: 57% of text is monospace"
+    },
+    {
+      "sev": "WARN",
+      "code": "mono-heavy",
+      "msg": "mobile: 57% of text is monospace"
+    }
+  ]
+}

@@ -27,3 +27,5 @@ design/references/**/*.jpg
 design/references/**/*.webp
 evidence/mobbin-refs/
 # Never ignore sponsor-required folders (check project/config.json required_paths), e.g. .kiro/
+.vercel
+.env*

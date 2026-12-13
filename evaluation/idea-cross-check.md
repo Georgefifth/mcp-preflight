@@ -1,0 +1,36 @@
+# Idea cross-check (independent reviewer)
+
+Fresh-context reviewer; no access to the dossier's Recommendation while judging. Deadline context: ~2 hours total, ~60-minute build budget. Claims below are from live probes and public pages verified 2026-12-13.
+
+## Idea A: MCP Preflight (trust check before your agent connects)
+
+- Verdict: supported
+- Evidence check: The pain is real and the datasource exists. Verified the attack write-up https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks (HTTP 200) and the first-hand complaint https://www.reddit.com/r/mcp/comments/1w9f4rq/one_of_my_mcp_servers_died_overnight_so_i_went/ (HTTP 200). Ran the dossier's kill criterion for real on an 8-server sample config (`evaluation/qoder/sample-config.json`): 6/8 resolve to a Wellknown record, and 5/8 carry status + 30-day reliability + history events — above the "fewer than half" threshold, so the stated kill criterion is NOT triggered. Real data observed: firecrawl `live`, successRate 1.0 (61 probes), 36 `tool_surface_changed` events (v3.42.0→v3.43.0 changed `firecrawl_search`); context7 `live`, successRate 1.0, 6 tool changes; weather-history `unavailable`, successRate 0.0 ("5 consecutive checks failed; never seen responding").
+- Strongest objection: The two most common official reference servers — `@modelcontextprotocol/server-memory` and `server-filesystem` — do not resolve at all (404 on lookup; only unrelated same-named servers appear), and the "changed its tools N times" headline only fires for 2/8 entries because auth-gated servers (github, notion) expose no tool surface. A config full of local `npx` servers will read as mostly "not indexed" unless the UI reframes those honestly and the demo config leans on remote servers.
+- What would change my mind: If a more representative config (e.g. 8 local stdio servers) dropped full-signal resolution below 4/8, or if URL/package matching needed fuzzy heuristics that miss more than ~1 in 3 real entries, the "one verdict per server in seconds" promise collapses and I would demote it.
+
+## Idea B: Stack Scout (job description → verified MCP stack)
+
+- Verdict: supported
+- Evidence check: `POST /resolve` is fast and live-verified: "create a github issue", "send a slack message", and "read and write local csv files" each returned 3 live candidates with `confidence: "observed"` in ~0.5 s against https://wellknown.network/docs/api (HTTP 200). The demand signal is public: https://www.reddit.com/r/mcp/comments/1xawbyv/1_in_9_servers_in_the_official_mcp_registry_is/ (HTTP 200).
+- Strongest objection: This largely re-exposes the sponsor's own `/resolve` behind an LLM keyword split, and relevance is approximate — "create a github issue" returned `github-audit-mcp` (an audit server) as the top pick, not an issue-authoring server. Originality (25% of the score) is the weak axis, and "why this one" risks overselling capability match that the API only partially guarantees.
+- What would change my mind: If a side-by-side test showed `/resolve` queries for common jobs routinely returned wrong-capability servers (not just this one case), the promise "each pick does the job" would be false and I would drop it; conversely a strong, honest capability-relevance layer would raise originality.
+
+## Idea C: Failover Relay (MCP proxy that swaps a dead server for a live one)
+
+- Verdict: not supported
+- Evidence check: The trigger scenario is real https://www.reddit.com/r/mcp/comments/1w9f4rq/one_of_my_mcp_servers_died_overnight_so_i_went/ (HTTP 200), but the dossier's kill criterion fires. I compared callable tool surfaces of three "equivalent" weather MCP servers via `GET /agents/{id}/tools`: pirate-weather exposes `pirate_weather_forecast`/`forecast_grid`; weather-gc-ca exposes `current_observations`/`climate_daily`/`active_alerts`; thx93-weather exposes `get-forecast`/`get-alerts`. No shared tool name or argument shape exists between a primary and a replacement, so an automatic swap cannot be shown honestly without a per-server schema adapter.
+- Strongest objection: Beyond the tool-shape mismatch, building a working MCP client/proxy that transparently reroutes a failed call in ~60 minutes is high-risk; the honest demo would be a mocked switch, which violates the truth rule and would be visible to judges.
+- What would change my mind: Finding two production weather (or other) servers that expose the same tool name with compatible input schema, plus a ready-made MCP proxy library, would make a real failover demo plausible — neither is true in the time left.
+
+## Search and rejections
+
+Reviewed model/tooling: fresh-context independent, ~8 min of probe time. Searches/probes run: Wellknown `/search` across firecrawl, github, stripe, notion, context7, memory, filesystem, weather; `/agents/{id}/status`, `/history`, `/tools`; `POST /resolve` for three job descriptions; handle 404 checks for the official reference servers. Public sources verified: https://wellknown.network/docs/api, https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks, and the three r/mcp threads above (all HTTP 200). Rejected as standalone builds: (1) a generic "search UI over Wellknown" — duplicates the sponsor's own index and adds no judgement; (2) a vertical chat agent — the FAQ explicitly discourages "general-purpose assistants or basic chatbots" (https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon); (3) Sandcovery/BoxLite execution demos — account + coupon setup costs the build budget. Prior art to absorb, not dismiss: mcp-scan's pinning/lockfile trust cue (https://github.com/invariantlabs-ai/mcp-scan) is worth echoing as a pinned-version note, while beating it on zero-install, whole-config, pre-connection history.
+
+## Reviewer ranking
+
+1. **Idea A — MCP Preflight** (supported). Best fit for a 60-minute build: one screen, a 5-second payoff, and its core value genuinely depends on data no other tool exposes (observed status, 30-day reliability, tool-surface/auth/TLS history). The measured 6/8 resolve and 5/8 full-signal result clears the kill criterion; the risk is honest framing of "not indexed" local servers and fallback reasons when no tool changes exist.
+2. **Idea B — Stack Scout** (supported). Very buildable and live-verified, but it is close to the sponsor's own `/resolve` and its relevance is only approximate (`github-audit-mcp` for "create a github issue"), which pressures the originality score. It is worth keeping as A's "find a replacement" action rather than a separate submission.
+3. **Idea C — Failover Relay** (not supported). Most original concept, but the failover demo fails its own kill criterion: equivalent weather servers share no callable tool shape, so an honest automatic swap cannot be shown in the time left.
+
+**Should Idea A absorb the "Toolwatch" change-feed idea?** Keep A single-purpose. Absorb only the *signal*: surface recent `tool_surface_changed`, `auth_posture_changed`, and `tls_changed` events as the evidence behind each verdict, and optionally a compact "recent changes" column. Do **not** add a separate change-feed view: only 2/8 sampled servers had tool-surface events, a feed serves an ongoing-monitoring user (a different occasion from the pre-connect check), and a second view would dilute the ten-second, one-action payoff the rubric rewards.

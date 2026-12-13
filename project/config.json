@@ -10,11 +10,13 @@
   "sponsor_tech": [
     "Wellknown"
   ],
-  "processes_user_input": false,
-  "review_profile": "vultr",
+  "processes_user_input": true,
+  "review_profile": "standard",
   "idea_selection": "evidence-first",
-  "slice_candidates": 2,
-  "quality_commands": [],
+  "slice_candidates": 1,
+  "quality_commands": [
+    "npx tsc --noEmit"
+  ],
   "fix_commands": {
     "js": [],
     "rust": []
@@ -22,9 +24,9 @@
   "app_dir": ".",
   "install": "npm install",
   "build": "npm run build",
-  "test": "",
+  "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
-  "live_url": "",
+  "live_url": "https://mcp-preflight.vercel.app",
   "repo_url": ""
 }

@@ -1,0 +1,25 @@
+:root {
+  --bg-canvas: #FAF8F3;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F2EFE7;
+  --border-subtle: #CFCABD;
+  --border-strong: #9C9688;
+  --text-primary: #111111;
+  --text-muted: #57534E;
+  --accent-primary: #D7261E;
+  --accent-primary-hover: #B81E17;
+  --accent-secondary: #2B4A6F;
+  --status-pass: #166534;
+  --status-pass-bg: #ECFDF5;
+  --status-review: #92400E;
+  --status-review-bg: #F3E3A1;
+  --status-block: #D7261E;
+  --status-block-bg: #FEF2F2;
+  --status-unindexed: #57534E;
+  --status-unindexed-bg: #F2EFE7;
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-body: 'Libre Franklin', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius-md: 6px;
+  --radius-sm: 4px;
+}

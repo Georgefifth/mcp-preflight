@@ -1,0 +1,269 @@
+{
+  "url": "https://mcp-preflight.vercel.app",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-13T14:17:55.953Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "textarea:{\"mcpServers\": { \"firecrawl\": { \"url\": \"https://mcp.firecraw"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 5,
+          "label": "button:Run preflight check"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 5,
+          "label": "button:Run preflight check"
+        },
+        {
+          "step": 6,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 7,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "textarea:{\"mcpServers\": { \"firecrawl\": { \"url\": \"https://mcp.firecraw"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Connect an agent (MCP)"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 18,
+          "label": "button:Inspect evidence"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Connect an agent (MCP)"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 7,
+          "label": "button:Copy JSON"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 5,
+          "label": "button:Run preflight check"
+        },
+        {
+          "step": 14,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:Remote drift & dead check (4 servers)"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 16,
+          "action": "dblclick",
+          "targetIdx": 4,
+          "label": "button:Clear"
+        },
+        {
+          "step": 17,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Clear"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Remote drift & dead check (4 servers)"
+        },
+        {
+          "step": 20,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Connect an agent (MCP)"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "textarea:{\"mcpServers\": { \"firecrawl\": { \"url\": \"https://mcp.firecraw"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Clear"
+        },
+        {
+          "step": 5,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "",
+          "label": "textarea:{\"mcpServers\": { \"firecrawl\": { \"url\": \"https://mcp.firecraw"
+        },
+        {
+          "step": 6,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Mixed stack (6 servers)"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Connect an agent (MCP)"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 6,
+          "label": "button:Close modal"
+        },
+        {
+          "step": 9,
+          "action": "dblclick",
+          "targetIdx": 5,
+          "label": "button:Run preflight check"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 5,
+          "label": "button:Run preflight check"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 4,
+          "label": "button:Clear"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Connect an agent (MCP)"
+        },
+        {
+          "step": 14,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Remote drift & dead check (4 servers)"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 16,
+          "label": "button:Inspect evidence"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Remote drift & dead check (4 servers)"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 25,
+          "label": "button:Copy JSON"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 19,
+          "label": "button:Find live replacement"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 14,
+          "label": "button:Inspect evidence"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "-999999",
+          "label": "textarea:{\"mcpServers\": { \"firecrawl\": { \"url\": \"https://mcp.firecraw"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"https://mcp-preflight.vercel.app\" --seed 42 --steps 20 --out \"evidence/explore\""
+}

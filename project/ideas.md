@@ -33,6 +33,7 @@ Rejected:
 - Generic "agent marketplace / search UI over Wellknown" — duplicates wellknown.network's own search page; no judgement added.
 - Vertical chat agent (e.g. compliance Q&A) — FAQ discourages "general-purpose assistants or basic chatbots"; no real data source in 2h.
 - Sandcovery/BoxLite execution demo — coupon + account setup risk with ~2h left.
+- Idea C: Failover Relay (runtime MCP proxy) — rejected after independent review in `evaluation/idea-cross-check.md`: live Wellknown `/agents/{id}/tools` checks across `pirate-weather`, `weather-gc-ca`, and `thx93-weather` showed zero shared tool names or argument schemas, so an honest automatic swap cannot be built in ~60 min.
 
 Most promising untested lead: whether judges value a security/reliability gate for MCP configs over a more visible "agent does a task" demo.
 
@@ -64,22 +65,8 @@ Most promising untested lead: whether judges value a security/reliability gate f
 - Rubric fit: Track 02 + Wellknown; originality weaker — close to Wellknown's own `/resolve`.
 - Kill criterion: if `/resolve` results for common jobs are mostly irrelevant or unverified, the output looks random.
 
-## Idea C: Failover Relay (MCP proxy that swaps a dead server for a live one)
-
-- User: a team running an agent in production that depends on a third-party remote MCP server.
-- Problem: when a remote server dies mid-run, the agent errors out and the job fails until a human edits config.
-- First-hand evidence: https://www.reddit.com/r/mcp/comments/1w9f4rq/one_of_my_mcp_servers_died_overnight_so_i_went/
-- Today they: get paged, find a replacement manually, redeploy.
-- Best alternative: client-side retries; self-hosting the server.
-- Reason to switch: automatic, evidence-based failover to a live server with the same capability.
-- Try-it moment: demo agent calls a weather tool, primary is down, relay shows "switched to X (live, 100% 30-day)" and the answer still arrives.
-- Core flow: 1) proxy receives tool call; 2) primary fails; 3) Wellknown resolve finds live equivalent with compatible tool; 4) relays call; 5) logs the swap.
-- Feasibility: high risk — tool schemas differ across servers, live MCP client/proxy in 60 min is tight.
-- Rubric fit: Track 02 + Wellknown; strong originality, weak demo reliability.
-- Kill criterion: if two "equivalent" servers do not share a callable tool shape for the demo capability, failover cannot be shown honestly.
-
 ## Recommendation
 
 - Decision: shortlist
 
-Pending independent review (evaluation/idea-cross-check.md). Draft view: A leads — it uses the part of Wellknown nobody else has (observed history and tool-surface changes), has a 5-second visible payoff with real data, and folds B's best piece (resolve a live alternative) into its fix step. B is the safe fallback if record matching fails. C is the most original but cannot be shown reliably in the time left.
+Independent review completed in `evaluation/idea-cross-check.md` (with live 8-server kill-criterion test in `evaluation/qoder/sample-findings.md`). Idea A (**MCP Preflight**) leads: 6/8 realistic servers resolved and 5/8 returned full status, 30-day reliability, and history events (including Firecrawl's 36 `tool_surface_changed` events and Context7's 6). Idea B (**Stack Scout**) is supported as the safe fallback and its `/resolve` lookup is folded into Idea A's "Find live replacement" action. Idea C (**Failover Relay**) was rejected due to incompatible tool schemas across equivalent servers.
