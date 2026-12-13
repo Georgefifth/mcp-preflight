@@ -1,0 +1,32 @@
+{
+  "profile": "vultr",
+  "stage": "slice",
+  "requirements": "The approved core flow and error path pass with shared fixtures. An independently run representative case outside the bundled example demonstrates the approved payoff and any follow-on use it depends on. A first-time visitor can explain the product and find the primary action. Both viewports meet the agreed contract. The interface must also meet the approved design direction for what is visually prominent and what information fits on screen in the first and result states.",
+  "comparison_criteria": "Compare first-screen comprehension, visual hierarchy, typography, spacing, consistency, interaction feedback and mobile craft. Explain each preference with a concrete difference and its effect on the user.",
+  "specialists": [
+    {"role": "specialist", "criteria": "Verify the observed core result and error recovery against the shared task and contract. Inspect the representative product-use findings, including the starting condition, baseline, result and any required follow-on use. Fail a confirmed missing capability or outcome. Block if there is only bundled-demo evidence or the actual result cannot be established."},
+    {"role": "visual", "criteria": "Inspect the actual desktop and mobile first and result screenshots against the approved direction and reference images. For each state, name what draws attention first, what a visitor can see without scrolling, and whether that matches the intended outcome and action. Return FAIL with the specific viewport, state, screenshot and violated expectation when the wrong action dominates or the layout obscures key information that the approved direction says to show. Use BLOCKED if required screenshots or the approved visual expectations are absent. A clean browser report alone cannot satisfy this review. Reserve preferences on styling for A/B."}
+  ],
+  "candidates": [
+    {
+      "id": "candidate-1",
+      "builder_model": "vultr/deepseek-v4.1-flash-1017",
+      "checks": [
+        ["python3", "scripts/precheck.py", "--root", ".", "--url", "http://127.0.0.1:4183", "--explore"],
+        ["node", "shared-check.mjs", "1"]
+      ],
+      "evidence": {"browser findings": "inputs/1/findings.md", "product-use findings": "inputs/1/product-use.md", "approved visual expectations": "inputs/visual-expectations.md"},
+      "images": {"desktop first screen": "inputs/1/desktop.png", "desktop result": "inputs/1/desktop-result.png", "mobile first screen": "inputs/1/mobile.png", "mobile result": "inputs/1/mobile-result.png", "approved reference": "inputs/reference.png"}
+    },
+    {
+      "id": "candidate-2",
+      "builder_model": "vultr/glm-5.3-flash",
+      "checks": [
+        ["python3", "scripts/precheck.py", "--root", ".", "--url", "http://127.0.0.1:4184", "--explore"],
+        ["node", "shared-check.mjs", "2"]
+      ],
+      "evidence": {"browser findings": "inputs/2/findings.md", "product-use findings": "inputs/2/product-use.md", "approved visual expectations": "inputs/visual-expectations.md"},
+      "images": {"desktop first screen": "inputs/2/desktop.png", "desktop result": "inputs/2/desktop-result.png", "mobile first screen": "inputs/2/mobile.png", "mobile result": "inputs/2/mobile-result.png", "approved reference": "inputs/reference.png"}
+    }
+  ]
+}

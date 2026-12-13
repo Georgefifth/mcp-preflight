@@ -1,0 +1,23 @@
+rules:
+  - id: warn-component-timer
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: >
+      Direct setTimeout/setInterval in a UI component can compound into state
+      races or leaks. Confirm cleanup on unmount, or move state transitions into
+      explicit handlers or a dedicated hook.
+    paths:
+      include:
+        - "*.tsx"
+        - "*.jsx"
+        - "*.vue"
+        - "*.svelte"
+      exclude:
+        - "**/hooks/**"
+        - "**/lib/**"
+        - "**/utils/**"
+    pattern-either:
+      - pattern: setTimeout(...)
+      - pattern: setInterval(...)
+      - pattern: window.setTimeout(...)
+      - pattern: window.setInterval(...)

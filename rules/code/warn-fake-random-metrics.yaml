@@ -1,0 +1,19 @@
+rules:
+  - id: warn-fake-random-metrics-js
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: >
+      Math.random() detected. Never fake scores, telemetry, or status metrics;
+      compute values from real data (AGENTS.md Rule 1).
+    pattern: Math.random()
+
+  - id: warn-fake-random-metrics-py
+    languages: [python]
+    severity: WARNING
+    message: >
+      Random value generation detected. Never fake scores, telemetry, or status
+      metrics; compute values from real data (AGENTS.md Rule 1).
+    pattern-either:
+      - pattern: random.random()
+      - pattern: random.uniform(...)
+      - pattern: random.randint(...)

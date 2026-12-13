@@ -1,0 +1,19 @@
+{
+  "workers": ["vultr/deepseek-v4.1-flash-1017", "vultr/glm-5.3-flash"],
+  "specialist_roles": {
+    "demand": {"models": ["vultr/qwen3.8-flash-next", "vultr/mimo-v2.6-flash"]},
+    "specialist": {"models": ["vultr/deepseek-v4.1-flash-1017", "vultr/glm-5.3-flash", "vultr/qwen3.8-flash-next", "vultr/mimo-v2.6-flash"]},
+    "visual": {"models": ["vultr/mimo-v2.6-flash", "vultr/qwen3.8-flash-next"], "visual": true}
+  },
+  "defaults": {
+    "judges": ["vultr/qwen3.8-flash-next", "vultr/mimo-v2.6-flash"],
+    "escalation_judges": ["vultr/glm-5.3", "vultr/mimo-v2.6-pro"],
+    "fallback": "vultr/mimo-v2.6-flash",
+    "vision_models": ["vultr/qwen3.8-flash-next", "vultr/mimo-v2.6-flash"],
+    "require_builder_models": true,
+    "require_agreement": true,
+    "require_failure_reproduction": true,
+    "swap_check": true,
+    "timeout": 180
+  }
+}

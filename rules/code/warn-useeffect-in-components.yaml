@@ -1,0 +1,17 @@
+rules:
+  - id: warn-useeffect-in-components
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: >
+      useEffect inside a UI component often hides derived state or event-driven
+      updates. Prefer computing derived values during render or handling updates
+      in event handlers / custom hooks.
+    paths:
+      include:
+        - "*.tsx"
+        - "*.jsx"
+      exclude:
+        - "**/hooks/**"
+    pattern-either:
+      - pattern: useEffect(...)
+      - pattern: React.useEffect(...)

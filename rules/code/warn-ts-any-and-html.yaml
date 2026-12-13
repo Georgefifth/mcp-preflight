@@ -1,0 +1,25 @@
+rules:
+  - id: no-explicit-any
+    languages: [typescript]
+    severity: WARNING
+    message: >
+      Explicit `any` bypasses type safety. Define a concrete interface, union,
+      or `unknown` with narrowing.
+    pattern-either:
+      - pattern: "($X : any)"
+      - pattern: "$X as any"
+
+  - id: no-dangerously-set-inner-html
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: >
+      Avoid dangerouslySetInnerHTML unless rendering sanitized trusted HTML.
+      Prefer structured JSX elements.
+    pattern: <$TAG dangerouslySetInnerHTML={...} ... />
+
+  - id: no-debug-console-log
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: >
+      Remove leftover console.log debug statements from product source files.
+    pattern: console.log(...)

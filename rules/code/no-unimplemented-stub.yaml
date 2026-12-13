@@ -1,0 +1,22 @@
+rules:
+  - id: no-unimplemented-stub-js
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: >
+      Unimplemented stub found in core code. Implement the behavior or remove
+      the dead path before review.
+    patterns:
+      - pattern: throw new Error($MSG)
+      - metavariable-regex:
+          metavariable: $MSG
+          regex: (?i)^['"`]\s*(not implemented|todo\b)
+
+  - id: no-unimplemented-stub-py
+    languages: [python]
+    severity: ERROR
+    message: >
+      NotImplementedError stub found in core code. Implement the behavior or
+      remove the dead path before review.
+    pattern-either:
+      - pattern: raise NotImplementedError(...)
+      - pattern: raise NotImplementedError

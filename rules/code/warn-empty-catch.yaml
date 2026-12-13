@@ -1,0 +1,30 @@
+rules:
+  - id: warn-empty-catch-js
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: >
+      Empty catch block silently swallows errors. Handle, recover, or log a
+      clear diagnostic.
+    pattern-either:
+      - pattern: |
+          try { ... } catch ($E) {}
+      - pattern: |
+          try { ... } catch {}
+
+  - id: warn-empty-catch-py
+    languages: [python]
+    severity: WARNING
+    message: >
+      Empty except/pass block silently swallows errors. Handle, recover, or
+      surface the failure explicitly.
+    pattern-either:
+      - pattern: |
+          try:
+              ...
+          except $E:
+              pass
+      - pattern: |
+          try:
+              ...
+          except:
+              pass

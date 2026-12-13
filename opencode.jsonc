@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // The builder must not be able to loosen its own gates. Edit these files by hand if you need to change them.
+  "permission": {
+    "edit": {
+      "scripts/gate.py": "deny",
+      "scripts/audit_claims.py": "deny",
+      "scripts/ui_lint.py": "deny",
+      "scripts/code_lint.py": "deny",
+      "scripts/precheck.py": "deny",
+      "scripts/promote_rule.py": "deny",
+      "scripts/browser/probe.mjs": "deny",
+      "scripts/browser/explore.mjs": "deny",
+      "scripts/visual_refine.py": "deny",
+      "scripts/select_mobbin_ref.py": "deny",
+      "scripts/review_stage.py": "deny",
+      "scripts/benchmark_ux.py": "deny",
+      "rules/code/**": "deny",
+      "pipeline/profiles/vultr-review.json": "deny",
+      ".opencode/agents/evaluator.md": "deny",
+      ".opencode/skills/browser-verification/references/scoring.md": "deny"
+    }
+  },
+  "mcp": {
+    // Optional: set "enabled" to true for browser access via MCP.
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y", "@playwright/mcp@latest"],
+      "enabled": false
+    }
+  }
+}

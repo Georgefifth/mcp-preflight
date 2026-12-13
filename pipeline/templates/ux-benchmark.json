@@ -1,0 +1,28 @@
+{
+  "builder_model": "vultr/glm-5.3-flash",
+  "task": "{{Describe the same user task, starting input and expected outcome for every product}}",
+  "viewport": "390x760",
+  "products": [
+    {
+      "id": "ours",
+      "kind": "ours",
+      "access": "observed",
+      "trace": "ours-before.md",
+      "screens": {"first": "ours-before-first.png", "outcome": "ours-before-outcome.png"}
+    },
+    {
+      "id": "competitor-1",
+      "kind": "competitor",
+      "access": "observed",
+      "trace": "competitor-1.md",
+      "screens": {"first": "competitor-1-first.png", "outcome": "competitor-1-outcome.png"}
+    },
+    {
+      "id": "competitor-2",
+      "kind": "competitor",
+      "access": "blocked",
+      "trace": "competitor-2.md",
+      "reason": "{{What prevented this browser attempt}}"
+    }
+  ]
+}
