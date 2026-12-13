@@ -1,0 +1,457 @@
+[#about]
+01
+About
+[#challenge]
+02
+Challenges
+[#technology]
+03
+Tech
+[#resources]
+04
+Resources
+[#schedule]
+05
+Schedule
+[#referrals]
+06
+Referrals
+[#prizes]
+07
+Prizes
+[#guidelines]
+08
+Submit
+[#faq]
+09
+FAQ
+Registration open
+48-hour online hackathon
+Dec 11–13, 2026
+Agent
+Stack 48
+AI Agents & Tools Hackathon
+Build specialized AI agents or the tools that power them.
+Join a 48-hour hackathon focused on building practical AI systems. Create a specialized agent that solves a specific real-world problem, or develop tools, APIs, MCP servers, and integrations that extend what AI agents can do. Two main tracks plus special ones, one competition, and the freedom to build with the technologies you choose.
+01
+Reason
+Plan the work.
+02
+Connect
+Use tools & systems.
+03
+Act
+Move the task forward.
+04
+Prove
+Return a real outcome.
+START
+Dec 11 · 17:00 CET
+Q&A on Discord one hour after kickoff
+[https://discord.gg/9BFw6Gvn55] Join Discord →
+[https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon/signup] Enroll
+[#challenge] Read the challenge
+Submissions close Dec 13 · 17:00 CET
+[#about] About
+[#challenge] Challenge
+[#technology] Tech
+[#resources] Resources
+[#schedule] Schedule
+[#referrals] Referrals
+[#prizes] Prizes
+[#guidelines] Submit
+[#faq] FAQ
+About
+Build what’s next for AI agents.
+Agent Stack 48 is a 48-hour hackathon for developers building specialized AI agents and the tools that power them. From vertical agents solving industry-specific challenges to MCP servers, APIs, and toolkits that unlock new capabilities, the focus is on creating practical, working technology.
+The brief
+48H
+Build something useful
+Ship a working specialized AI agent or an agent-ready tool, integration, or toolkit. Your project should address a clearly defined problem or capability gap and demonstrate practical functionality.
+Dec 11 · 17:00 CET → Dec 13 · 17:00 CET
+Open stack
+Bring your own stack
+Use the models, frameworks, APIs, MCP servers, cloud services, and developer tools that make sense for your build.
+Live support
+Q&A at 18:00 CET
+One hour after kickoff, join the NativelyAI Labs Discord for the live Q&A session and event support.
+[https://discord.gg/9BFw6Gvn55] Open NativelyAI Labs Discord →
+Challenges
+Build an agent with a purpose. Or the tools that make agents possible.
+The next generation of AI isn’t just about smarter agents. It’s also about the tools that allow them to interact with the world.
+Agent Stack 48 challenges developers to build either highly specialized AI agents designed for specific industries and workflows, or the tools and infrastructure that enable agents to access information, interact with systems, and perform meaningful actions.
+Whether you’re building a vertical agent or a reusable toolkit, the goal is the same: solve a real problem, build something functional, and demonstrate its value.
+Track 01
+Specialized AI Agents
+Build an AI agent designed to solve a specific problem within a defined industry, profession, or workflow. Focus on depth, reliability, and practical results rather than general-purpose functionality.
+Examples
+Compliance review agents, infrastructure incident investigation agents, scientific research agents, or industry-specific workflow automation.
+01
+Track 02
+Tools & Toolkits for AI Agents
+Build tools that extend what AI agents can access, understand, or do. These can be standalone APIs, MCP servers, SDKs, connectors, integrations, or reusable toolkits that enable agents to interact with external systems.
+Examples
+MCP servers for specialized platforms, APIs for accessing industry data, agent-ready software integrations, or reusable tools for complex workflows.
+02
+Special Track Human+Tech Week
+Build AI that expands human potential
+As AI agents become increasingly capable of reasoning, making decisions, and taking action, the opportunity is not simply to automate more tasks, but to fundamentally improve how people work, live, learn, and interact with the world. Human+Tech Week challenges builders to develop specialized AI agents and agent-enabling technologies that advance human agency, well-being, and societal flourishing. Build a solution that addresses a meaningful human or institutional challenge, demonstrating how humans and AI can work together to achieve better outcomes than either could independently.
+What to build
+Develop a specialized AI agent, API, MCP server, integration, or toolkit addressing one or more of the following areas:
+01
+Future of Work & Human Agency
+Empower individuals and organizations to develop new capabilities, improve decision-making, access opportunities, and collaborate effectively with AI.
+02
+Healthspan & Human Well-Being
+Improve access to healthcare, preventive care, health information, cognitive well-being, or coordination between individuals and healthcare providers.
+03
+Flourishing Cities & Communities
+Help communities and public institutions deliver more accessible, efficient, inclusive, and responsive services.
+04
+Human+AI Collaboration & Trust
+Build technologies that enable effective human-agent collaboration through transparency, contextual understanding, accountability, consent, and meaningful human oversight.
+Challenge requirements
+Projects should: address a clearly defined human or institutional need; demonstrate a functional AI agent or agent-enabling technology; preserve or enhance human agency and decision-making; demonstrate a tangible improvement over existing approaches; identify a realistic pathway toward adoption and real-world implementation. Participants are free to choose their own models, frameworks, infrastructure, and development tools.
+The bigger opportunity
+Build beyond the hackathon. Develop technologies with the potential to address real-world challenges faced by employers, healthcare systems, educational institutions, cities, and communities. The goal is not simply to demonstrate what AI can do, but what people can achieve because of it.
+All tracks are evaluated on technical execution, innovation, practical utility, and demonstrated functionality. You don’t need to build a complete agent to submit a tool or toolkit.
+01 / DEFINE
+Find a real problem
+Identify a specific workflow, industry challenge, or missing capability that your agent or tool will address.
+02 / BUILD
+Create your solution
+Develop a specialized AI agent or build a tool, API, MCP server, or toolkit that enables new agent capabilities.
+03 / DEMONSTRATE
+Prove it works
+Show your solution in action through a working demo, real integration, or reproducible workflow.
+Technology
+Your stack. Your choice.
+Build with the models, frameworks, APIs and infrastructure that best fit your project. All technologies and partner offers are optional.
+Optional AI-powered development tool
+Native.Builder
+Use Native.Builder to build applications, interfaces or components of your hackathon project.
+50 free credits for new users.
+[https://nativelyai.com/builder]
+Open Native.Builder
+↗
+[https://lablab.build/ai-tutorials/native-builder-getting-started]
+Getting-started guide
+↗
+Create an account, build your project and publish a working demo.
+Agent tools & infrastructure
+Build the capability itself
+MCP servers, custom APIs, SDKs, and integrations are all valid project submissions, not just technologies used to build agents. Choose the architecture that makes the most sense for the capability you’re creating.
+[https://modelcontextprotocol.io/]
+MCP Development
+Build tools and resources that AI agents can use.
+→
+Agent sandboxes & execution
+Sandcovery
+Run code, execute commands and test projects in isolated, ephemeral sandboxes.
+1,500 free vCPU-hours per team
+· valid for 34 days from the date of claim.
+Optional free month of Sandcovery Pro, separate from the hours. Available for up to 300 teams.
+[https://lablab.build/redeem-coupon/sandcovery-credits-coupon-agent-stack]
+Get free credits
+↗
+[https://lablab.build/redeem-coupon/sandcovery-pro-coupon-agent-stack]
+Get one month of Pro
+↗
+Free credits claim deadline:
+January 13, 2027, at 00:00 UTC.
+Team leaders only:
+one coupon code per team for each offer. Redeem your code in Sandcovery, then invite your teammates to your Sandcovery workspace. Individual team members should not claim separately.
+Retrieve the credits code using the button.
+Sign in to Sandcovery and redeem it at  [https://www.sandcovery.com/app/billing/redeem] Billing → Redeem
+.
+For optional Pro, retrieve the separate code, select  [https://www.sandcovery.com/app/billing] Upgrade to Pro
+, and apply it at checkout.
+Pro requires a payment card
+, even with the free month, and is
+not required to use the free hours
+. Sponsored hours exclude sandboxes started from snapshots or using your own provider key. Available to account holders aged 18 and over. Terms apply.
+Agent discovery & verification
+Wellknown
+Find live AI agents, MCP servers and tools, check their availability and connect the right capabilities to your project.
+Free index, API and MCP access — no sponsored credits needed.
+[https://wellknown.network/dashboard/keys]
+Get a free API key
+↗
+[https://wellknown.network/mcp]
+Connect the MCP server
+↗
+Create an API key or connect the MCP server to your coding agent, then discover the tools you need.
+Third-party tools may have separate pricing or authentication requirements.
+Isolated execution
+BoxLite
+BoxLite gives AI agents an isolated workspace to run code, install dependencies and test changes. Use the open-source runtime locally or BoxLite Cloud to deploy an app and share a live preview.
+BoxLite coupon available
+· Up to 100 teams.
+Team leaders only: one code per team.
+[https://lablab.build/redeem-coupon/boxlite-coupon-agent-stack]
+Get BoxLite coupon
+↗
+[https://app.boxlite.ai]
+Open BoxLite Cloud
+↗
+[https://docs.boxlite.ai/cloud/quickstart]
+Cloud Quickstart
+↗
+[https://docs.boxlite.ai/]
+BoxLite Product Documentation
+↗
+How to redeem your coupon
+Team leader: click
+Get BoxLite coupon
+above to retrieve your code.
+[https://boxlite.ai/] Sign up or sign in to BoxLite
+.
+Open  [https://app.boxlite.ai/dashboard/billing?tab=wallet] Billing → Wallet
+and create a wallet if you do not already have one.
+Click
+Have a coupon code?
+and enter your coupon code.
+Follow the Cloud Quickstart to deploy your first app and share an HTTPS preview, or run the open-source runtime locally.
+Resources
+Everything you need to start building.
+Official partner documentation and practical guides. Coupon access and setup steps are in the Technology section above.
+[https://lablab.build/ai-tutorials/native-builder-getting-started]
+Native.Builder
+Getting-started tutorial
+A step-by-step guide to building and publishing with Native.Builder.
+→
+[https://modelcontextprotocol.io/]
+MCP
+Build tools for AI agents
+Develop MCP servers and connect AI applications to external systems.
+→
+[https://docs.boxlite.ai/cloud/quickstart]
+Quickstart
+BoxLite Cloud Quickstart
+A step-by-step guide to deploying your first app and creating a shareable HTTPS preview link.
+→
+[https://docs.boxlite.ai/]
+Documentation
+BoxLite Product Documentation
+Full documentation for BoxLite Cloud and the open-source version, including SDK/API references and usage examples.
+→
+[https://www.sandcovery.com/docs/quickstart]
+Sandcovery
+Quickstart
+Create your account, set up the SDK, and run your first sandbox. Claim event hours from the Technology section.
+→
+[https://www.sandcovery.com/docs]
+Sandcovery
+Documentation
+SDKs, agent framework guides, routing and billing.
+→
+[https://wellknown.network/docs/api]
+Wellknown
+Documentation
+Explore the index, HTTP API, MCP server, A2A and ARD search.
+→
+[https://wellknown.network/mcp]
+Wellknown
+MCP server
+Connect the live agent and tool index to your coding agent.
+→
+[https://aistudio.google.com/]
+Google AI
+Google AI Studio
+Prototype with Gemini models and create an API key.
+→
+[https://ai.google.dev/gemini-api/docs]
+Google AI
+Gemini API documentation
+Official documentation for integrating Gemini into your application.
+→
+[https://ai.google.dev/gemma]
+Google AI
+Gemma
+Explore the open model family and developer resources.
+→
+[https://lablab.build/ai-tutorials]
+Community
+Tutorial library
+Browse guides on models, APIs, agents and developer tools.
+→
+Event Schedule
+All times are in Central European Time (CET).
+Dec 11 · 17:00 CET
+Kickoff & build starts
+The 48-hour build window begins immediately after the kickoff briefing. Start building from this point and continue until the submission deadline.
+Start
+Dec 11 · 18:00 CET
+Live Q&A on Discord
+Bring setup, challenge, technology, and team questions one hour after kickoff.
+[https://discord.gg/9BFw6Gvn55] Join the NativelyAI Labs Discord →
+Live session
+Dec 12 · All day
+Build continues
+The build window remains open continuously. Develop, connect tools, test the workflow, and keep shipping.
+Build
+Dec 13 · 17:00 CET
+Submission closes
+The 48-hour build window ends. Complete and submit your project page, repository, demo, and submission materials by 17:00 CET.
+Deadline
+Referral board
+Bring builders into the relay.
+Once your enrollment is approved, generate your personal referral link from the event dashboard, share it with builders, and watch your community score grow.
+Community leaderboard
+Referral points are a visible community score. They do not affect project judging or winner selection, and there is no separate referral prize pool.
+200
+points per successful referral
+1
+Get approved
+Enroll in Agent Stack 48 and wait until your participation is approved.
+2
+Generate your link
+Open your event dashboard and generate your personal referral link.
+3
+Share & track
+Invite builders and follow referral activity from the dashboard and live leaderboard.
++200
+You earn points when someone joins through your link and submits a project.
++100
+The referred participant earns points when they submit their project.
+Referral activity is tracked separately from project judging and winner selection. Keep sharing your link and follow your position on the community leaderboard.
+Prizes
+Compete for partner prizes.
+Agent Stack 48
+Prize pool
+One competition, two main tracks, one set of winners. Whether you build a specialized AI agent or a tool that extends agent capabilities, your project competes for the same prizes.
+All project building must take place during the official 48-hour build window.
+Wellknown prize
+BEST USE OF WELLKNOWN TECHNOLOGY
+$588
+A free year of Wellknown Build ($588 value) for each member of the team.
+Sandcovery prize
+BEST USE OF SANDCOVERY TECHNOLOGY
+$500
+$500 value of Sandcovery credits for the best project based on Sandcovery resources.
+Human+Tech Week prize
+BEST BUILD THAT EXPANDS HUMAN POTENTIAL
+$399
+$399 ticket for the Grand Opening and three summit days: AGENCY, HOPE, and REACH given to the members of the team.
+BoxLite prizes
+BOXLITE PRIZES
+$350 in credits
+1st place
+$200
+2nd place
+$100
+3rd place
+$50
+All BoxLite prizes are awarded in credits.
+Submission
+Make the work easy to verify.
+A strong submission clearly demonstrates what you’ve built, the problem it solves, and how it works. Whether you’re submitting a specialized agent or a standalone tool, judges should be able to understand its purpose, technical implementation, and practical value.
+Project
+Project title and clear description
+Working specialized AI agent, tool, API, MCP server, integration, or toolkit
+Track selection: Specialized AI Agents or Tools & Toolkits for AI Agents
+Technology and category tags
+Technical architecture and explanation of how the agent or tool works, including its intended use case and relevant integrations
+Proof
+Public GitHub repository
+Demo or application URL
+Recorded demo video
+Cover image and presentation materials
+For tool and toolkit submissions, demonstrate how your solution can be used by an AI agent or integrated into an agentic workflow. Building a complete agent application is not required.
+[https://lablab.build/ai-articles/hackathon-guidelines]
+Participation
+Hackathon Guidelines
+General NativelyAI Labs participation guidance.
+→
+[https://lablab.build/getting-started-guide]
+Start here
+Getting Started Guide
+Platform basics for first-time NativelyAI Labs participants.
+→
+[https://lablab.build/hackathon-rules]
+Rules
+Hackathon Rule Book
+Review NativelyAI Labs’s hackathon rules before submitting.
+→
+FAQ
+Before you build.
+What qualifies as a specialized AI agent?
+An agent designed to solve a clearly defined problem within a specific industry, profession, or workflow. We encourage focused, purpose-built agents rather than general-purpose assistants or basic chatbots.
+Can I submit a tool without building an agent?
+Yes. Tools and toolkits are an equally important part of Agent Stack 48. You can submit MCP servers, APIs, SDKs, integrations, connectors, or other solutions that extend the capabilities of AI agents. A complete agent application is not required.
+Are there separate prizes for each track?
+No. Both tracks compete for the same overall prize pool. Projects are evaluated based on their technical quality, innovation, practical utility, and demonstrated functionality.
+Do I have to use specific technologies?
+No. Agent Stack 48 is an open-stack hackathon. You’re free to use whichever models, frameworks, APIs, infrastructure, or development tools best suit your project. Native.Builder is available as an optional development resource, and new Native.Builder users receive 50 free credits.
+Do I have to use MCP?
+No. MCP is one way to build tools for AI agents, but custom APIs, SDKs, direct integrations, and other architectures are equally welcome.
+When is the live Q&A?
+December 11 at 18:00 CET — exactly one hour after kickoff — in the NativelyAI Labs Discord.
+Do referral points affect judging?
+No. Referral points are a separate community leaderboard and do not affect project judging, prizes, or winner selection.
+Where can I find the prize details?
+The current partner prizes and credit awards are listed in the Prizes section above.
+" loading="lazy" title="Custom HTML" style="height:150px">
+Footer navigation
+Unlocking state-of-the-art artificial intelligence and building with the world's talent
+[https://www.linkedin.com/company/lablab-build]
+LinkedIn
+[https://x.com/lablabai]
+Twitter/X
+[https://www.instagram.com/lablab.build/]
+Instagram
+[https://discord.gg/udrtjKDNrd]
+Discord
+[https://www.youtube.com/@lablab-build]
+YouTube
+[https://www.twitch.tv/lablabai]
+Twitch
+Other group brands:
+[https://nativelyai.com]
+Links
+[/tech] AI Tech
+[/ai-hackathons] AI Hackathons
+[/ai-hackathons/year/2025] Past Hackathons
+[/ai-tutorials] AI Tutorials
+[/apps] AI Applications
+[https://nativelyai.com/#products] NativelyAI
+[/ai-articles] AI Articles
+[/leaderboard] Leaderboard
+[/writers] Writers
+lablab
+[/guide] Hackathon Guidelines
+[/terms-of-use] Terms of Use
+[/code-of-conduct] Code of Conduct
+[/privacy-policy] Privacy Policy
+[/security-policy] Security
+Get in touch
+[https://discord.gg/udrtjKDNrd]
+Discord
+[/sponsor]
+Sponsor
+[/cooperation]
+Cooperation
+[/contributor-guidelines]
+Contribute
+[/cdn-cgi/l/email-protection#ee8d8183839b80879a97ae828f8c828f8cc08c9b87828a]
+Send email
+© 2026 NativelyAI Inc. All rights reserved.
+3.103.1
+Chat
+Ask our AI about this hackathon.
+[/help-center]
+Help Center
+Browse FAQs and guides.
+[https://discord.gg/udrtjKDNrd]
+Discord Community
+Chat with mentors and the team.
+Help
+[/]
+[/ai-hackathons] AI Hackathons
+[/apps] AI Apps
+[/tech] AI Tech
+[/ai-tutorials] AI Tutorials
+[/ai-articles] AI Articles
+[https://nativelyai.com/#products] NativelyAI
+[/sponsor] Sponsor
+Toggle main menu

@@ -1,12 +1,15 @@
 {
   "hackathon_name": "agent-stack-48",
   "devpost_url": "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon",
-  "deadline_iso": "",
+  "deadline_iso": "2026-12-13T17:00:00+01:00",
   "video_max_seconds": 180,
   "required_paths": [
-    "LICENSE"
+    "LICENSE",
+    "README.md"
   ],
-  "sponsor_tech": [],
+  "sponsor_tech": [
+    "Wellknown"
+  ],
   "processes_user_input": false,
   "review_profile": "vultr",
   "idea_selection": "evidence-first",
